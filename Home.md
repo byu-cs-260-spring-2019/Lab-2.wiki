@@ -4,7 +4,7 @@ Once you have an API key, you can call the API, using the JavaScript fetch() met
 
 We're going to do the following in this lab:
 
-* learn how to use the [OpenWeatherMap API](https://openweathermap.org/api) to [fetch and display current weather conditions](https://github.com/BYU-CS-260-Spring-2019/lab2/wiki/Current-Weather-Conditions)
-* learn how to use the [OpenWeatherMap API](https://openweathermap.org/api) to [fetch and display the weather forecast](https://github.com/BYU-CS-260-Spring-2019/lab2/wiki/Weather-Forecast)
+* learn how to use the [OpenWeatherMap API](https://openweathermap.org/api) to [fetch and display current weather conditions](https://github.com/byu-cs-260-spring-2019/Lab-2/wiki/Current-Weather-Conditions)
+* learn how to use the [OpenWeatherMap API](https://openweathermap.org/api) to [fetch and display the weather forecast](https://github.com/BYU-CS-260-spring-2019/Lab-2/wiki/Weather-Forecast)
 
 
